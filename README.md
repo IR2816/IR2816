@@ -5,7 +5,7 @@
 **Mobile & Web Developer** · Flutter · Next.js · TypeScript
 
 Building cross-platform mobile apps and modern web products with clean architecture and practical UX.  
-Former frontend web intern at **BUMDes Semplak Barat (Kampung Wisata Si Capit)**, Bogor.
+Informatics undergraduate (FINKOM, Universitas Binaniaga) · Completed frontend web internship at **BUMDes Semplak Barat**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/irfan-muhamad-ilham-49bb3339b/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/irr2816/)
@@ -37,16 +37,10 @@ Former frontend web intern at **BUMDes Semplak Barat (Kampung Wisata Si Capit)**
 
 ---
 
-## GitHub Activity
+## Highlights
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IR2816&theme=dark&hide_border=false&include_all_commits=true&count_private=true" alt="IR2816 GitHub Stats" />
-  <img src="https://nirzak-streak-stats.vercel.app/?user=IR2816&theme=dark&hide_border=false" alt="IR2816 GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IR2816&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="IR2816 Top Languages" />
-</p>
+- **Cross-platform & Web Delivery:** Built and shipped Flutter clients and Next.js web apps with CI/CD workflows.
+- **Pinned Repositories:** Check the pinned section below for active codebases, CI pipelines, and documentation.
 
 ---
 
