@@ -20,7 +20,7 @@ Informatics undergraduate (FINKOM, Universitas Binaniaga) · Completed frontend 
 | Project | Summary | Stack | Links |
 | :--- | :--- | :--- | :--- |
 | **Anime-Viewer** | Media & anime browsing client focused on clean UI and fast navigation | Mobile / Web | [Repo](https://github.com/IR2816/Anime-Viewer) |
-| **K-C Gallery Viewer CoMake** | Cross-platform gallery viewer with masonry layout, download manager, and analytics | Flutter · Dart · Firebase | [Profile](https://github.com/IR2816/K-C-Gallery-Viewer-CoMake) |
+| **K-C Gallery Viewer CoMake** | Cross-platform gallery viewer with masonry layout, download manager, and analytics | Flutter · Dart · Firebase | [Repo](https://github.com/IR2816/K-C-Gallery-Viewer-CoMake) |
 | **Si Capit Tourism** | Tourism showcase web platform for BUMDes Kampung Wisata Si Capit | Next.js · TypeScript · Tailwind | [Live](https://sicapit.vercel.app) |
 | **Sembara Adventure** | Rafting and outdoor activity booking experience | Next.js · TypeScript · Tailwind | [Live](https://sembaradventure.vercel.app) |
 
